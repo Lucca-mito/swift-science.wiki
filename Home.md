@@ -1,1 +1,1 @@
-Welcome to the swift-science wiki!
+Welcome to the Swift Science wiki!
